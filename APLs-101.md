@@ -69,4 +69,5 @@ These properties are referenced with `dot.spellName.PROPERTY`.
 | interrupt_if        | add conditions to interrupt check                 | `interrupt_if=ticks>=2`            |
 | active_enemies      | check how many enemies are currently active       | `active_enemies=1`                 |
 | run_action_list     | Run the specified action list                     | `run_action_list,name=single,if=X` |
-| target.health.pct   | Check the current health % of the target          | `target.health.pct<35              |
+| target.health.pct   | Check the current health % of the target          | `target.health.pct<35`             |
+| insanity            | Check the status of the resource                  | `insanity>90`                      |
