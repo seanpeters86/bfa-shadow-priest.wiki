@@ -71,3 +71,4 @@ These properties are referenced with `dot.spellName.PROPERTY`.
 | run_action_list     | Run the specified action list                     | `run_action_list,name=single,if=X` |
 | target.health.pct   | Check the current health % of the target          | `target.health.pct<35`             |
 | insanity            | Check the status of the resource                  | `insanity>90`                      |
+| in_flight           | Check if an action with travel time is in flight  | `action.x.in_flight`               |
