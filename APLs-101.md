@@ -32,7 +32,6 @@ These properties are referenced with `cooldown.spellName.PROPERTY`.
 | Property | Description                                     | Example                                |
 | -------- | ----------------------------------------------- | -------------------------------------- |
 | .up      | Check if the cooldown is ready to be used again | `cooldown.void_bolt.up`                |
-| .down    | Check if the spell is currently cooling down    | `cooldown.void_bolt.down`              |
 | .charges | Check how many charges the cooldown has         | `cooldown.shadow_word_death.charges=2` |
 
 ### Talent
